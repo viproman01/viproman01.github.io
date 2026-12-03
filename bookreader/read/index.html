@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#171411">
   <meta name="description" content="Читайте EPUB в BookReader прямо в браузере.">
-  <meta name="bookreader-release" content="0.1.1">
-  <meta name="bookreader-revision" content="da8817fb73d508dc">
+  <meta name="bookreader-release" content="0.2.0">
+  <meta name="bookreader-revision" content="62d2b841d376cd78">
   <title>BookReader — веб-читалка EPUB</title>
   <link rel="stylesheet" href="./style.29a3d7c2af10.css">
-  <script type="module" src="./reader.0b91b512f8fd.js"></script>
+  <script type="module" src="./reader.51c4f5cb56f4.js"></script>
 </head>
 <body>
   <main id="app">
@@ -47,9 +47,17 @@
           </label>
         </section>
         <p id="library-status" class="status" role="status">Открываем библиотеку…</p>
-        <details id="account" hidden>
-          <summary>Синхронизация устройств</summary>
-          <form id="sign-in">
+        <details id="account">
+          <summary>Аккаунты и устройства</summary>
+          <details id="service-settings">
+            <summary>Сервер библиотеки</summary>
+            <form id="service-form">
+              <label>Адрес сервера<input id="service-url" type="url" required placeholder="https://…" spellcheck="false"></label>
+              <button type="submit">Подключить сервер</button>
+            </form>
+            <p id="service-status" class="status" role="status"></p>
+          </details>
+          <form id="sign-in" hidden>
             <label>Код аккаунта<input id="account-code" type="password" autocomplete="off" spellcheck="false" maxlength="43" required></label>
             <div class="account-actions">
               <button type="submit">Подключить</button>
@@ -61,6 +69,22 @@
               <button id="account-show-code" type="button" aria-controls="account-code-panel">Код для другого устройства</button>
               <button id="sign-out" type="button">Выйти</button>
             </div>
+            <p id="shared-state" class="status" role="status"></p>
+            <div class="account-actions">
+              <button type="button" id="sync-books">Синхронизировать сейчас</button>
+              <button type="button" id="copy-device-books" hidden>Добавить книги с этого устройства</button>
+            </div>
+            <div id="linked-members" class="account-actions"></div>
+            <details id="link-accounts">
+              <summary>Связать два аккаунта</summary>
+              <p>Оба аккаунта получат доступ к книгам и позициям друг друга. Приглашение действует 15 минут.</p>
+              <button type="button" id="issue-invite">Создать приглашение</button>
+              <label id="issued-invite" hidden>Код для второго аккаунта<input id="invite-output" readonly autocomplete="off" spellcheck="false"></label>
+              <form id="accept-invite">
+                <label>Код из первого аккаунта<input id="invite-input" autocomplete="off" required spellcheck="false" maxlength="40"></label>
+                <button type="submit">Принять и объединить библиотеки</button>
+              </form>
+            </details>
             <div id="account-code-panel" class="account-code-panel" hidden>
               <label>Код аккаунта<input id="account-code-output" readonly spellcheck="false" autocomplete="off"></label>
               <p class="status">Сохраните код в безопасном месте. Он нужен для входа на другом устройстве.</p>
