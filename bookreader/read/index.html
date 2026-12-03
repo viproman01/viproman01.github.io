@@ -5,11 +5,11 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#171411">
   <meta name="description" content="Читайте EPUB в BookReader прямо в браузере.">
-  <meta name="bookreader-release" content="0.1.0">
-  <meta name="bookreader-revision" content="875aef67f025b279">
+  <meta name="bookreader-release" content="0.1.1">
+  <meta name="bookreader-revision" content="da8817fb73d508dc">
   <title>BookReader — веб-читалка EPUB</title>
-  <link rel="stylesheet" href="./style.400c3836bed5.css">
-  <script type="module" src="./reader.eda901d1adf4.js"></script>
+  <link rel="stylesheet" href="./style.29a3d7c2af10.css">
+  <script type="module" src="./reader.0b91b512f8fd.js"></script>
 </head>
 <body>
   <main id="app">
@@ -80,12 +80,12 @@
             <label class="toc">Глава<select id="toc"></select></label>
             <button id="copy-position" type="button">Ссылка на позицию</button>
           </div>
-          <div id="page" tabindex="0" aria-label="Текст главы">
+          <div id="page" tabindex="0" aria-label="Страница книги">
             <article id="text" class="paper"></article>
           </div>
           <div class="navigation">
             <button id="previous" type="button">Назад</button>
-            <span id="indicator"></span>
+            <span id="indicator" aria-live="polite"></span>
             <button id="next" type="button">Дальше</button>
           </div>
         </div>
