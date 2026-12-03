@@ -1,12 +1,12 @@
 {
-  "version": "0.4.0",
-  "download": "https://viproman01.github.io/bookreader/BookReader-0.4.0.dmg",
-  "sha256": "fab9ed104b7d03e2b3dbddbed15bc4695563e9fcd643ca688ad4e52ad342479a",
-  "sizeBytes": 514506,
+  "version": "0.4.1",
+  "download": "https://viproman01.github.io/bookreader/BookReader-0.4.1.dmg",
+  "sha256": "7822fe325d905fcae1a9e389e4d80aae1b5f2a0da3fd76ad2d59a30cb6af76e6",
+  "sizeBytes": 470323,
   "minimumMacOS": "14.0",
   "architectures": [
     "arm64",
     "x86_64"
   ],
-  "readerRevision": "6f24a3b27bd8f1f6"
+  "readerRevision": "664af31f20e16fd6"
 }
