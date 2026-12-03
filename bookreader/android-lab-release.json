@@ -1,8 +1,8 @@
 {
-  "version": "0.2.0",
-  "versionCode": 3,
-  "downloadUrl": "https://viproman01.github.io/bookreader/BookReader-Lab-0.2.0-arm64-test.apk",
+  "version": "0.2.1",
+  "versionCode": 4,
+  "downloadUrl": "https://viproman01.github.io/bookreader/BookReader-Lab-0.2.1-arm64-test.apk",
   "packageId": "com.bookreader.lab",
-  "size": 42478615,
-  "sha256": "8270badb72bd7f99792854f5b4136bff1a3fabf2cb32fe6bf8672ad32ff5879e"
+  "size": 42454039,
+  "sha256": "7f87464b0eac0b98b23ace403a094c274267c2c754f1dd549c37a34551c5ac4f"
 }
