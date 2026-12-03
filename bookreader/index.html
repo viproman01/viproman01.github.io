@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="BookReader — читалка EPUB для Android с локальной библиотекой и интерактивным перелистыванием.">
+  <meta name="description" content="BookReader для Mac, Android и браузера. Локальная библиотека EPUB, синхронизация места чтения и заметки к выделенному тексту на Mac и в веб-версии.">
   <meta name="theme-color" content="#151311">
-  <title>BookReader — читалка EPUB для Android</title>
+  <title>BookReader — читалка EPUB для Mac, Android и браузера</title>
   <style>
     :root { color-scheme: dark; --bg: #151311; --ink: #f1e9df; --muted: #c9b8a5; --accent: #edb98a; --line: #514336; }
     * { box-sizing: border-box; }
@@ -52,6 +52,7 @@
     .features p { margin: 0; color: var(--muted); }
     .android-shots { margin: 24px 0 0; display: flex; flex-wrap: wrap; align-items: start; gap: 24px; }
     .android-shots figure { margin: 0; max-width: min(100%, 220px); }
+    .android-shots .mac-shot { width: min(100%, 480px); max-width: 100%; }
     .android-shots img, .android-shots video { display: block; width: 100%; height: auto; border-radius: 8px; }
     .android-shots figcaption { color: var(--muted); font-size: .88rem; margin-top: 8px; }
     footer { border-top: 1px solid var(--line); padding: 23px 0 40px; color: var(--muted); font-size: .88rem; }
@@ -70,14 +71,16 @@
   <main class="wrap">
     <section class="hero" aria-labelledby="title">
       <div>
-        <span class="eyebrow">Android · EPUB</span>
+        <span class="eyebrow">Mac · Android · Веб</span>
         <h1 id="title">BookReader</h1>
-        <p class="lead">Читалка, в которой страницу можно подхватить за край. Импортированные книги хранятся в локальной библиотеке.</p>
+        <p class="lead">Открывайте EPUB, сохраняйте цитаты и возвращайтесь к своим заметкам на Mac или в браузере. Начатую книгу можно продолжить с того же места.</p>
         <div class="actions">
+          <a class="button" href="./BookReader-0.3.0.dmg" download>Скачать для Mac</a>
           <a class="button" href="./read/">Читать в браузере</a>
           <a class="button" href="./BookReader-Lab-0.2.0-arm64-test.apk" download>Скачать APK</a>
           <a href="#features">Возможности</a>
         </div>
+        <p class="note">Mac 0.3.0 · macOS 14 и новее · Apple Silicon и Intel. Откройте DMG и перетащите BookReader в «Программы». Тестовая сборка без нотарификации Apple.</p>
         <p class="note">Тестовая версия 0.2.0 · Android ARM64 · 42,5 МБ<br>Версия 0.2.0 обновляет «BookReader Тест». В профиле можно подключить устройства к одной библиотеке или связать два аккаунта приглашением.</p>
         <details class="note">
           <summary>Контрольная сумма APK (SHA-256)</summary>
@@ -109,10 +112,12 @@
       <ul>
         <li><h3>Импорт EPUB</h3><p>Книга выбирается из файлов устройства и сохраняется в библиотеку.</p></li>
         <li><h3>Общая библиотека</h3><p>EPUB и место чтения доступны на связанных устройствах. Тестовый сервер работает, пока включён Mac владельца.</p></li>
+        <li><h3>Заметки к тексту</h3><p>На Mac и в браузере выделите фразу и нажмите «В заметку». Сохраните цитату отдельно или добавьте комментарий. Кнопка «К тексту» вернёт к фрагменту.</p></li>
         <li><h3>Библиотека на устройстве</h3><p>Приложение восстанавливает сохранённые книги после перезапуска.</p></li>
         <li><h3>Жесты и оглавление</h3><p>Можно листать вперёд и назад и переходить к нужной главе.</p></li>
       </ul>
       <div class="android-shots">
+        <figure class="mac-shot"><a href="./screens/mac-notes.png"><img width="2080" height="1400" loading="lazy" src="./screens/mac-notes.png" alt="Заметка к выделенной цитате в приложении BookReader для Mac"></a><figcaption>Цитата с комментарием в приложении для Mac</figcaption></figure>
         <figure><a href="./screens/library.png"><img width="540" height="1170" loading="lazy" src="./screens/library.png" alt="Полка Android с тремя книгами русской классики"></a><figcaption>Классика в библиотеке Android</figcaption></figure>
         <figure><video width="540" height="1170" controls playsinline muted preload="none" poster="./screens/reader-fold.png" aria-label="Перелистывание на Android 16"><source src="./screens/page-turn.mp4" type="video/mp4"></video><figcaption>Перелистывание «Станционного смотрителя» на Android 16</figcaption></figure>
       </div>

@@ -1,0 +1,12 @@
+{
+  "version": "0.3.0",
+  "download": "https://viproman01.github.io/bookreader/BookReader-0.3.0.dmg",
+  "sha256": "a586f19af76cf8b3ee25f2d4a9fd1eb97343d09304f443c70e0cc958e196f08d",
+  "sizeBytes": 406296,
+  "minimumMacOS": "14.0",
+  "architectures": [
+    "arm64",
+    "x86_64"
+  ],
+  "readerRevision": "b7792e8d9b915650"
+}
